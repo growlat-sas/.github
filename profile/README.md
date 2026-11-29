@@ -41,6 +41,7 @@ Software a la medida, apps móviles y agentes de IA para negocios. Desde Bogotá
 - [Agente de IA para empresas de mensajería y última milla en Colombia: rastreo de guías, novedades de entrega y recaudo contraentrega](https://growlat.org/guias/agente-ia-mensajeria-ultima-milla-colombia/)
 - [Agente de IA para agencias de viajes y operadores turísticos en Colombia: cotizaciones, cupos, pagos y dudas del viaje](https://growlat.org/guias/agente-ia-agencia-viajes-operador-turistico-colombia/)
 - [Agente de IA para empresas de energía solar en Colombia: lectura de la factura de luz, precotización y visita técnica](https://growlat.org/guias/agente-ia-empresa-energia-solar-colombia/)
+- [Agente de IA para empresas de vigilancia y seguridad privada en Colombia: cotizaciones, novedades de los puestos y clientes](https://growlat.org/guias/agente-ia-empresa-vigilancia-seguridad-privada-colombia/)
 - [Agente de IA para IPS y clínicas: citas, confirmaciones y autorizaciones](https://growlat.org/guias/agente-ia-ips-clinica-citas-colombia/)
 - [Agente de IA para inmobiliarias: arriendos, visitas e inquilinos](https://growlat.org/guias/agente-ia-inmobiliaria-arriendos-colombia/)
 - [Cómo automatizar la selección de personal con IA en Colombia](https://growlat.org/guias/automatizar-seleccion-personal-con-ia-colombia/)
