@@ -52,6 +52,7 @@ Software a la medida, apps móviles y agentes de IA para negocios. Desde Bogotá
 - [Agente de IA para responder solicitudes de cotización en empresas de Colombia](https://growlat.org/guias/agente-ia-cotizaciones-ventas-b2b-colombia/)
 - [Agente de IA para cartera y cobranza en empresas de Colombia](https://growlat.org/guias/agente-ia-cartera-cobranza-empresa-colombia/)
 - [Agente de IA para funerarias y planes exequiales en Colombia: afiliados, cuotas y paso inmediato a la central](https://growlat.org/guias/agente-ia-funeraria-plan-exequial-colombia/)
+- [Agente de IA para institutos técnicos y academias en Colombia: inscripciones, cuotas y estudiantes](https://growlat.org/guias/agente-ia-instituto-tecnico-academia-colombia/)
 - [Cuánto cuesta un software a la medida en Colombia en 2026](https://growlat.org/guias/cuanto-cuesta-software-a-la-medida-colombia/)
 - [¿Software a la medida o software de caja? Cómo decidir en Colombia](https://growlat.org/guias/software-a-la-medida-o-software-de-caja-colombia/)
 - [Cómo automatizar los reportes de Excel de tu empresa en Colombia](https://growlat.org/guias/automatizar-reportes-excel-empresa-colombia/)
