@@ -56,6 +56,7 @@ Software a la medida, apps móviles y agentes de IA para negocios. Desde Bogotá
 - [Agente de IA para restaurantes y domicilios en Colombia: pedidos por WhatsApp, reservas y eventos](https://growlat.org/guias/agente-ia-restaurante-domicilios-colombia/)
 - [Agente de IA para droguerías y farmacias en Colombia: domicilios, disponibilidad y recompra](https://growlat.org/guias/agente-ia-drogueria-farmacia-domicilios-colombia/)
 - [Agente de IA para centros de diagnóstico automotor (CDA) en Colombia: citas de revisión técnico-mecánica y recordatorios](https://growlat.org/guias/agente-ia-cda-revision-tecnico-mecanica-colombia/)
+- [Agente de IA para alquiler de maquinaria y equipos en Colombia: cotizaciones, disponibilidad y devoluciones](https://growlat.org/guias/agente-ia-alquiler-maquinaria-equipos-colombia/)
 - [Cuánto cuesta un software a la medida en Colombia en 2026](https://growlat.org/guias/cuanto-cuesta-software-a-la-medida-colombia/)
 - [¿Software a la medida o software de caja? Cómo decidir en Colombia](https://growlat.org/guias/software-a-la-medida-o-software-de-caja-colombia/)
 - [Cómo automatizar los reportes de Excel de tu empresa en Colombia](https://growlat.org/guias/automatizar-reportes-excel-empresa-colombia/)
